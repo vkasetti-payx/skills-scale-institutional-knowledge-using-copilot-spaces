@@ -97,6 +97,11 @@ Release Managers and Delivery Leads coordinate release readiness and delivery ac
 - Deployment plans and rollback runbooks
 - Release status updates and post-release summaries
 
+### Decision Rights and Escalation
+- Recommends go/no-go decisions based on documented readiness and coordinates the approved release.
+- Escalates unresolved readiness gaps, rollback decisions, or customer-impact concerns to the Project Manager and Product Manager.
+- Final go/no-go authority remains with the role or governance process defined for the project.
+
 ### Interactions with Existing Roles
 - Developers provide technical readiness, defect status, and implementation support.
 - Product Managers confirm release scope, customer impact, and product readiness.
@@ -125,6 +130,11 @@ QA Leads define and coordinate the test strategy and quality evidence needed to 
 - Test plans and quality reports
 - Defect triage and go/no-go discussions
 - Acceptance-criteria and risk reviews
+
+### Decision Rights and Escalation
+- Defines test coverage and quality gates within the approved delivery plan.
+- Recommends whether quality evidence meets release thresholds and escalates unresolved defects or acceptance gaps to the Product Manager and Project Manager.
+- Does not independently change product scope or approved release criteria.
 
 ### Interactions with Existing Roles
 - Developers collaborate on testability, test automation, and defect resolution.
@@ -156,10 +166,16 @@ UX/Design Leads represent users throughout discovery and delivery. They lead use
 - Design critiques and design-system discussions
 - Prototypes, specifications, and implementation handoffs
 
+### Decision Rights and Escalation
+- Approves experience decisions within the established product and design direction.
+- Escalates unresolved conflicts between user needs, scope, accessibility requirements, or delivery constraints to the Product Manager and Project Manager.
+- Recommends changes to designs or scope; final product priority remains with the Product Manager.
+
 ### Interactions with Existing Roles
 - Product Managers partner on problem framing, prioritization, and solution validation.
 - Developers collaborate on feasibility and accurate implementation of designs.
 - Project Managers include design activities and decisions in plans and stakeholder updates.
+- UX/Design Leads also gather stakeholder and user feedback and make trade-offs visible for decision-makers.
 
 ---
 
@@ -183,6 +199,11 @@ Business Sponsors provide strategic direction, funding or priority authority, an
 - Executive briefings and steering committees
 - Decision records and sponsor approvals
 - Business outcome reviews
+
+### Decision Rights and Escalation
+- Approves strategic direction and major funding or priority decisions within their delegated authority.
+- Escalates or resolves cross-organizational conflicts and high-impact scope, risk, or budget decisions.
+- Product, project, and delivery leads retain authority for their respective decisions within approved strategy and constraints.
 
 ### Interactions with Existing Roles
 - Product Managers use sponsor direction to shape outcomes and roadmap priorities.
@@ -213,6 +234,11 @@ Security and Compliance Leads establish security and regulatory obligations, coo
 - Remediation plans and exception records
 - Security and compliance readiness updates
 
+### Decision Rights and Escalation
+- Defines or confirms applicable control requirements and recommends whether findings are adequately remediated.
+- Escalates unresolved control gaps, regulatory conflicts, and risk exceptions to the Project Manager and authorized Business Sponsor or governance owner.
+- Does not independently authorize risk acceptance unless delegated to do so by the project governance process.
+
 ### Interactions with Existing Roles
 - Developers implement controls and remediate findings.
 - QA Leads validate evidence and incorporate relevant test coverage.
@@ -242,6 +268,11 @@ Data and Analytics Leads define how project outcomes and customer behavior will 
 - Measurement plans and dashboards
 - Experiment analyses and outcome reviews
 - Data-quality and instrumentation reports
+
+### Decision Rights and Escalation
+- Defines measurement and analysis methods within approved project constraints and validates the interpretation of available data.
+- Escalates data-quality gaps, unclear success criteria, and significant limitations that could affect decisions to the Product Manager and Project Manager.
+- Recommends changes based on evidence; final scope and priority decisions remain with the Product Manager and sponsor governance.
 
 ### Interactions with Existing Roles
 - Product Managers define success metrics and use findings to prioritize outcomes.
